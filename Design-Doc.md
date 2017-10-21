@@ -1,4 +1,4 @@
-Radius Selection
+Radius Selection (Gracie)
 1. Select center point for A, B
 2. Select radius for A, B
 3. Find intersection of A,B
@@ -6,7 +6,7 @@ Radius Selection
 
 
 
-Species filtering
+Species filtering (Robert)
 1. Parse tree type input (Scientific name:: common name (optional): subtype)
 2. Drop down UI
 3. Select trees of type
